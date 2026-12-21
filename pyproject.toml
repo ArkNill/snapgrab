@@ -7,7 +7,8 @@ name = "snapgrab"
 version = "0.1.1"
 description = "URL to screenshot with metadata. Python MCP server included. Claude Vision optimized."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [{ name = "QuartzUnit" }]
 keywords = ["screenshot", "capture", "web", "mcp", "playwright", "llm", "claude"]

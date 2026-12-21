@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/snapgrab)](https://pypi.org/project/snapgrab/)
 [![Python](https://img.shields.io/pypi/pyversions/snapgrab)](https://pypi.org/project/snapgrab/)
-[![License](https://img.shields.io/github/license/QuartzUnit/snapgrab)](https://github.com/QuartzUnit/snapgrab/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-29%20passed-brightgreen)]()
 
 > [한국어 문서](README.ko.md) · [llms.txt](llms.txt)
@@ -125,7 +125,7 @@ result.metadata.url    # final URL after redirects
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) (MIT + No Claude)
 
 <!-- mcp-name: io.github.QuartzUnit/snapgrab -->
 

@@ -1,5 +1,5 @@
 # snapgrab
-> URL to screenshot + metadata. Claude Vision optimized. CLI / async Python / MCP.
+> URL to screenshot + metadata. VLM vision-model optimized. CLI / async Python / MCP.
 ## Install
 ```
 pip install snapgrab        # core
@@ -7,7 +7,7 @@ pip install snapgrab[mcp]   # + MCP server
 playwright install chromium
 ```
 ## Features
-Screenshot capture (PNG/JPEG/PDF), viewport presets (desktop/tablet/mobile/custom), Claude Vision auto-resize (1568px max + token estimation), metadata extraction (title/OG/favicon/status), element capture via CSS selector, multi-viewport comparison, dark mode, lazy-load handling.
+Screenshot capture (PNG/JPEG/PDF), viewport presets (desktop/tablet/mobile/custom), VLM vision auto-resize (1568px max + token estimation), metadata extraction (title/OG/favicon/status), element capture via CSS selector, multi-viewport comparison, dark mode, lazy-load handling.
 ## Exports
 `from snapgrab import capture` — async, returns `CaptureResult` with `.path`, `.vision_tokens`, `.metadata`
 ## Example

@@ -7,7 +7,7 @@
 
 > [한국어 문서](README.ko.md) · [llms.txt](llms.txt)
 
-> URL to screenshot with metadata. Claude Vision optimized.
+> URL to screenshot with metadata. VLM vision-model optimized.
 
 ```python
 from snapgrab import capture
@@ -22,9 +22,9 @@ print(result.vision_tokens)  # ~2764
 
 - **Screenshot capture** — PNG, JPEG, PDF with full-page support
 - **Page metadata** — title, description, Open Graph tags, favicon, HTTP status
-- **Claude Vision optimized** — auto-resize to 1568px, token cost estimation
+- **VLM vision-model optimized** — auto-resize to 1568px, token cost estimation
 - **Viewport presets** — desktop (1920x1080), tablet (768x1024), mobile (375x812)
-- **MCP server included** — 3 tools for Claude Code / MCP clients
+- **MCP server included** — 3 tools for MCP-compatible AI clients
 - **Element capture** — screenshot specific CSS selectors
 - **Dark mode** — force light/dark color scheme
 
@@ -95,7 +95,7 @@ snapgrab-mcp  # starts stdio MCP server
 flowchart LR
     A["🔗 URL"] --> B["Playwright\nlaunch browser"]
     B --> C["📸 Screenshot\nfull page / viewport"]
-    C --> D["Resize for\nClaude Vision"]
+    C --> D["Resize for\nVLM Vision"]
     D --> E["✅ Image +\nMetadata"]
 ```
 
@@ -107,7 +107,7 @@ result.format          # "png", "jpeg", "pdf"
 result.width           # viewport width
 result.height          # page height (full_page) or viewport height
 result.file_size       # bytes
-result.vision_tokens   # estimated Claude Vision token cost
+result.vision_tokens   # estimated VLM vision token cost
 result.vision_path     # path to Vision-optimized image (≤1568px)
 result.processing_time_ms
 result.metadata.title

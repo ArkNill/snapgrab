@@ -7,7 +7,7 @@
 
 > [English](README.md)
 
-URL을 스크린샷 + 메타데이터로 변환합니다. Claude Vision에 최적화되어 있습니다.
+URL을 스크린샷 + 메타데이터로 변환합니다. 비전 모델(VLM)에 최적화되어 있습니다.
 
 ```python
 from snapgrab import capture
@@ -22,9 +22,9 @@ print(result.vision_tokens)  # ~2764
 
 - **스크린샷 캡처** — PNG, JPEG, PDF 지원, 전체 페이지 캡처 가능
 - **페이지 메타데이터** — 제목, 설명, Open Graph 태그, 파비콘, HTTP 상태
-- **Claude Vision 최적화** — 1568px 자동 리사이즈, 토큰 비용 추정
+- **VLM 비전 최적화** — 1568px 자동 리사이즈, 토큰 비용 추정
 - **뷰포트 프리셋** — 데스크톱 (1920x1080), 태블릿 (768x1024), 모바일 (375x812)
-- **MCP 서버 내장** — Claude Code / MCP 클라이언트용 3개 도구
+- **MCP 서버 내장** — MCP 호환 AI 클라이언트용 3개 도구
 - **요소 캡처** — CSS 선택자로 특정 요소만 캡처
 - **다크 모드** — 라이트/다크 컬러 스킴 강제 적용
 
@@ -95,7 +95,7 @@ snapgrab-mcp  # stdio MCP 서버 시작
 flowchart LR
     A["🔗 URL"] --> B["Playwright\n브라우저 실행"]
     B --> C["📸 스크린샷\n전체 페이지 / 뷰포트"]
-    C --> D["리사이즈\nClaude Vision 최적화"]
+    C --> D["리사이즈\nVLM 비전 최적화"]
     D --> E["✅ 이미지 +\n메타데이터"]
 ```
 
@@ -107,7 +107,7 @@ result.format          # "png", "jpeg", "pdf"
 result.width           # 뷰포트 너비
 result.height          # 페이지 높이 (full_page) 또는 뷰포트 높이
 result.file_size       # 바이트
-result.vision_tokens   # Claude Vision 토큰 비용 추정치
+result.vision_tokens   # VLM 비전 토큰 비용 추정치
 result.vision_path     # Vision 최적화 이미지 경로 (≤1568px)
 result.processing_time_ms
 result.metadata.title

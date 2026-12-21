@@ -1,5 +1,5 @@
 # snapgrab
-> URL to screenshot + metadata. Claude Vision optimized. CLI / async Python / MCP.
+> URL to screenshot + metadata. VLM vision-model optimized. CLI / async Python / MCP.
 Requires Python >= 3.11. Deps: playwright>=1.49, Pillow>=10.0, click>=8.0, rich>=13.0. MCP extra: fastmcp>=2.0.
 ```
 pip install snapgrab              # core
@@ -20,7 +20,7 @@ Main entry point. `from snapgrab import capture`
 | `dark_mode` | `bool` | `False` | Force `prefers-color-scheme: dark` |
 | `output_dir` | `str` | `"/tmp/snapgrab"` | Output directory (auto-created) |
 | `quality` | `int \| None` | `None` | JPEG quality 0-100 (default 80 for jpeg, ignored otherwise) |
-| `optimize_vision` | `bool` | `True` | Resize to 1568px max for Claude Vision |
+| `optimize_vision` | `bool` | `True` | Resize to 1568px max for vision models (VLM) |
 | `headers` | `dict \| None` | `None` | Extra HTTP headers |
 | `_manager` | `BrowserManager \| None` | `None` | Reuse existing browser (MCP/batch mode) |
 Filename pattern: `{domain}_{viewport}_{YYYYMMDD_HHMMSS}.{format}`. Navigation timeout: 30s.
@@ -32,7 +32,7 @@ Filename pattern: `{domain}_{viewport}_{YYYYMMDD_HHMMSS}.{format}`. Navigation t
 | `width`, `height` | `int` | Dimensions in pixels |
 | `file_size` | `int` | Bytes |
 | `metadata` | `CaptureMetadata` | Page metadata (see below) |
-| `vision_tokens` | `int` | Estimated Claude Vision token cost |
+| `vision_tokens` | `int` | Estimated VLM vision token cost |
 | `vision_path` | `str` | Path to vision-optimized image (empty if same or PDF) |
 | `processing_time_ms` | `float` | Capture time in ms |
 ### `CaptureMetadata` (dataclass)

@@ -1,17 +1,17 @@
 [build-system]
-requires = ["setuptools>=75.0"]
+requires = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "snapgrab"
 version = "0.1.1"
-description = "URL to screenshot with metadata. Python MCP server included. Claude Vision optimized."
+description = "URL to screenshot with metadata. Python MCP server included. VLM vision-model optimized."
 readme = "README.md"
 license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [{ name = "QuartzUnit" }]
-keywords = ["screenshot", "capture", "web", "mcp", "playwright", "llm", "claude"]
+keywords = ["screenshot", "capture", "web", "mcp", "playwright", "llm", "vlm", "vision"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
